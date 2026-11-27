@@ -1,4 +1,4 @@
-# Hack the box
+# HACK THE BOX
 
 [Hack The Box](https://www.hackthebox.com/) és una plataforma d'entrenament en ciberseguretat ofensiva. La secció **Academy** ofereix mòduls guiats amb teoria i laboratoris pràctics; cada mòdul es divideix en seccions i moltes inclouen preguntes que es resolen atacant màquines reals (*targets*) des d'una màquina d'atac (*Pwnbox* o VPN).
 

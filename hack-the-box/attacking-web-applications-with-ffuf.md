@@ -1,4 +1,4 @@
-# Attacking Web Applications with Ffuf
+# ATTACKING WEB APPLICATIONS WITH FFUF
 
 {% hint style="warning" %}
 Mòdul pendent de realitzar.

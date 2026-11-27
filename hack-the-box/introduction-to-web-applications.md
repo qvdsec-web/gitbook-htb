@@ -1,4 +1,4 @@
-# Introduction to Web Applications
+# INTRODUCTION TO WEB APPLICATIONS
 
 Aquest mòdul explica com estan fetes les pàgines web per dins i quins problemes de seguretat solen tenir. Les preguntes són curtes i serveixen per comprovar que s'ha entès cada idea. A sota es comenta cada captura.
 

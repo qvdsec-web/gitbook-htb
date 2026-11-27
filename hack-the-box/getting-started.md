@@ -1,4 +1,4 @@
-# Getting Started
+# GETTING STARTED
 
 En aquest mòdul es fa un recorregut sencer: mirar quins serveis té una màquina, buscar informació, trobar per on entrar i arribar fins al control total. Tot sobre màquines de pràctiques, amb permís. A sota es comenta cada captura.
 

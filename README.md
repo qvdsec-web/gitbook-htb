@@ -1,4 +1,4 @@
-# Seguretat web – Hack The Box Academy
+# SEGURETAT WEB – HACK THE BOX
 
 **Mòdul:** C037 Seguretat en Sistemes, Xarxes i Serveis – RA3 Seguretat web (PT-3)
 **Alumne:** Daniel Hernández

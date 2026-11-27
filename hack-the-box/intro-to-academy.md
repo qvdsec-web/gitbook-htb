@@ -1,4 +1,4 @@
-# Intro to academy
+# INTRO TO ACADEMY
 
 Aquest primer mòdul és una presentació de la plataforma. No s'ataca res: només serveix per entendre com funciona Hack The Box Academy i deixar-ho tot a punt per als mòduls següents.
 

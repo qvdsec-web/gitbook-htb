@@ -1,4 +1,4 @@
-# SQL Injection Fundamentals
+# SQL INJECTION FUNDAMENTALS
 
 {% hint style="warning" %}
 Mòdul pendent de realitzar.

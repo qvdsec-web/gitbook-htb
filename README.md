@@ -1,16 +1,11 @@
-# SEGURETAT WEB – HACK THE BOX
+# HACK THE BOX
 
-**Mòdul:** C037 Seguretat en Sistemes, Xarxes i Serveis – RA3 Seguretat web (PT-3)
-**Alumne:** Daniel Hernández
-**Usuari Hack The Box:** `ddani` *(revisar)*
-**Centre:** Institut Gabriela Mistral – CFGS ASIX Ciberseguretat
+[Hack The Box](https://www.hackthebox.com/) és una plataforma d'entrenament en ciberseguretat ofensiva. La secció **Academy** ofereix mòduls guiats amb teoria i laboratoris pràctics; cada mòdul es divideix en seccions i moltes inclouen preguntes que es resolen atacant màquines reals (*targets*) des d'una màquina d'atac (*Pwnbox* o VPN).
 
-Aquest repositori documenta els mòduls de Hack The Box Academy proposats a la pràctica: per a cada mòdul es presenten els apartats, les tecnologies implicades, els reptes plantejats i com s'han superat, i una conclusió amb les principals amenaces i tècniques de protecció.
+Mòduls treballats:
 
-| Mòdul | Estat |
-| --- | --- |
-| Intro to Academy | ✅ Completat |
-| Getting Started | ✅ Completat |
-| Introduction to Web Applications | ✅ Completat |
-| Attacking Web Applications with Ffuf | ✅ Completat |
-| SQL Injection Fundamentals | ✅ Completat |
+1. **Intro to Academy** – funcionament de la plataforma.
+2. **Getting Started** – fonaments del pentesting: eines, enumeració, explotació i escalada de privilegis.
+3. **Introduction to Web Applications** – arquitectura de les aplicacions web i les seves vulnerabilitats típiques.
+4. **Attacking Web Applications with Ffuf** – fuzzing de directoris, paràmetres i vhosts.
+5. **SQL Injection Fundamentals** – injeccions SQL.

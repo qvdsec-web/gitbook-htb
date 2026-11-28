@@ -12,5 +12,5 @@ Aquest repositori documenta els mòduls de Hack The Box Academy proposats a la p
 | Intro to Academy | ✅ Completat |
 | Getting Started | ✅ Completat |
 | Introduction to Web Applications | ✅ Completat |
-| Attacking Web Applications with Ffuf | ⏳ Pendent |
-| SQL Injection Fundamentals | ⏳ Pendent |
+| Attacking Web Applications with Ffuf | ✅ Completat |
+| SQL Injection Fundamentals | ✅ Completat |
